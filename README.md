@@ -65,7 +65,7 @@ game days. My coursework version recovered within one region. This one survives 
   sent to SNS. A scripted **restore drill** proves recovery points restore.
 - **Testing:** `gameday.sh` injects a regional fault (Lambda concurrency → 0, or a health-check-only
   fault). A writer posts one sequenced item per second, pinned with `curl --resolve` to whatever the
-  zone's **authoritative** name server answers, so local DNS caching can't distort the t. The
+  zone's **authoritative** name server answers, so local DNS caching can't distort the result. The
   script measures RTO, client-visible write outage and failback, and checks **every acknowledged
   write** against the DR replica (RPO).
 - **Quality gates:** terraform fmt/validate, tflint, checkov (every skip justified inline), ruff +
