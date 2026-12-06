@@ -1,5 +1,11 @@
 # Architecture
 
+![Multi-region disaster recovery architecture on AWS](images/architecture.drawio.svg)
+
+The diagram is an editable draw.io file: open `docs/images/architecture.drawio.svg` in diagrams.net or the VS Code Draw.io extension.
+
+## Detailed request flow
+
 ```mermaid
 flowchart TB
     client([Client]) -->|"https://ledger.&lt;domain&gt;"| r53{{"Route 53<br/>failover routing"}}
