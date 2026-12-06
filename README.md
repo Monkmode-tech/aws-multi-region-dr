@@ -93,17 +93,7 @@ game days. My coursework version recovered within one region. This one survives 
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    client([Client]) --> r53{{"Route 53 failover<br/>ledger.&lt;domain&gt;"}}
-    r53 -->|PRIMARY| p["us-east-2<br/>HTTP API → Lambda"]
-    r53 -.->|SECONDARY| d["us-east-1<br/>HTTP API → Lambda"]
-    p --> tp[("DynamoDB replica")]
-    d --> td[("DynamoDB replica")]
-    tp <-->|"global table<br/>&lt; 1 s"| td
-    s3p[("S3")] -->|CRR| s3d[("S3 replica")]
-    bp[("Backup vault")] -->|daily copy| bd[("DR vault<br/>Vault Lock")]
-```
+![Multi-region disaster recovery architecture on AWS](docs/images/architecture.drawio.svg)
 
 Details: [architecture](docs/architecture.md) · [DR strategy](docs/dr-strategy.md) · [runbook](docs/runbook.md) · [cost](docs/cost.md) · [ADRs](docs/adr)
 
