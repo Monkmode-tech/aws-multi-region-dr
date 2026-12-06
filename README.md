@@ -5,6 +5,26 @@
 ![AWS](https://img.shields.io/badge/AWS-Route%2053%20%C2%B7%20DynamoDB%20%C2%B7%20Lambda-FF9900?logo=amazonwebservices)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**AWS services used**
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/route53.svg" width="40" height="40" alt="Route 53"><br><sub>Route 53</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/api-gateway.svg" width="40" height="40" alt="API Gateway"><br><sub>API Gateway</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/lambda.svg" width="40" height="40" alt="Lambda"><br><sub>Lambda</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/dynamodb.svg" width="40" height="40" alt="DynamoDB"><br><sub>DynamoDB</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/backup.svg" width="40" height="40" alt="AWS Backup"><br><sub>AWS Backup</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/s3.svg" width="40" height="40" alt="S3"><br><sub>S3</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/certificate-manager.svg" width="40" height="40" alt="Certificate Manager"><br><sub>Certificate Manager</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/sns.svg" width="40" height="40" alt="SNS"><br><sub>SNS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
+  </tr>
+</table>
+
 **Roles this project supports:** Cloud Solutions Architect · Cloud Architect · Cloud Engineer · Site Reliability / Cloud DevOps Engineer
 
 ## In plain terms (2-minute read)
